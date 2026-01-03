@@ -3,7 +3,7 @@ from scoring import score_text
 from frequency import frequency_score
 from entropy import entropy_score
 
-DISPLAY_KEYS = 4  # nombre de clés affichées (pour la vidéo)
+DISPLAY_KEYS = 4  # nombre de clés affichées (tous les clés sont calculés mais seulement 4 sont affichés)
 
 
 def crack_caesar_verbose(ciphertext):
